@@ -178,6 +178,9 @@ svg#sky{width:100%;max-width:580px;height:auto;display:block;margin:0 auto}
 .fsbtn{position:absolute;right:8px;top:54px;z-index:4;width:38px;height:38px;padding:0;display:flex;align-items:center;justify-content:center;background:var(--panel);border:1px solid var(--line);border-radius:8px;color:var(--ink);min-height:0}
 .glbox.fs{position:fixed!important;inset:0;max-width:none;width:100vw;height:100dvh;aspect-ratio:auto;z-index:1000;border:0;margin:0}
 body.fsoff{overflow:hidden}
+/* 6.46 puni zaslon: prikaz je iznad svih izbornika i preko cijele visine */
+body.fsoff :has(.glbox.fs){z-index:1000!important}
+html body .glbox.fs{width:100vw!important;height:100dvh!important}
 .fpvbar{position:absolute;right:6px;bottom:6px;z-index:3;display:flex;gap:6px;align-items:center}
 .fpvi{width:38px;height:38px;padding:0;display:flex;align-items:center;justify-content:center;font:600 20px var(--f-data);line-height:1;background:var(--panel);border:1px solid var(--line);border-radius:8px;color:var(--ink);min-height:0}
 .fpvx{height:38px;padding:0 10px;font-size:12px;font-weight:600;background:var(--panel);border:1px solid var(--line);border-radius:8px;min-height:0}
